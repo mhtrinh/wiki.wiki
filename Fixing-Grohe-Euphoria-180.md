@@ -16,3 +16,6 @@ One day my Grohe Euphoria 180 shower start dripping from the top head ... Issue:
 * Put back water
 * Turn the blue knob until both head and hand shower stop.
 * Trial and error: put the grey cap and the handle: see if it is align to the stop position. If not: take out the gray cap, turn it a bit and try again.
+
+#### Images
+![](images/20210224_103203.jpg)
