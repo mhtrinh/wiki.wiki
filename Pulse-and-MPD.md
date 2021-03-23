@@ -23,3 +23,13 @@ List sink in pulse and choose one: `pacmd list-sinks | grep name`
 
 Create a mono sink: `pacmd load-module module-remap-sink sink_name=mono master=alsa_output.pci-0000_00_0e.0.analog-stereo channels=2 channel_map=mono,mono`
 
+## Make MPD output to external card
+List available sink : `pacmd list-sinks | grep name`
+In `mpd.conf` add : 
+```
+audio_output {
+        type            "pulse"
+        name            "Pulse External"
+        sink            "alsa_output.usb-C-Media_Electronics_Inc._USB_Audio_Device-00.analog-stereo"
+}
+```
