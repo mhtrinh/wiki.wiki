@@ -62,3 +62,31 @@ This show:
    - `MPD pulse` (index 47) > `bluez_sink.00_12_6F_6C_29_4D.a2dp_sink` (sink 6)
 
 To move the TV to bluetooth: `pacmd move-sink-input 46 6`
+
+## Remove a virtual sink that you created
+You need to use the module number: `pacmd list-sinks`
+```
+[...]
+        channel map: front-left,front-right
+                     Stereo
+        used by: 0
+        linked by: 0
+        configured latency: 0.00 ms; range is 0.50 .. 2000.00 ms
+        module: 26
+        properties:
+                device.master_device = "alsa_output.usb-C-Media_Electronics_Inc._USB_Audio_Device-00.analog-stereo"
+                device.class = "filter"
+                device.description = "Remapped usb"
+                device.icon_name = "audio-card"
+[...]
+```
+
+Here the sink have module `26`. To remove it: `pacmd unload-module 26`
+
+
+## Rename a sink
+Current trick: create a remap sink with a new name.
+```
+pacmd load-module module-remap-sink sink_name=NewName master=alsa_output.usb-C-Media_Electronics_Inc._USB_Audio_Device-00.analog-stereo remix=no
+```
+
