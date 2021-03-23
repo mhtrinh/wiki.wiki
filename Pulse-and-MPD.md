@@ -33,3 +33,5 @@ audio_output {
         sink            "alsa_output.usb-C-Media_Electronics_Inc._USB_Audio_Device-00.analog-stereo"
 }
 ```
+
+To have a simpler name, use the remap trick that create a new sink with given name, and map it back to your original sink. See Pulse page
