@@ -35,3 +35,28 @@ audio_output {
 ```
 
 To have a simpler name, use the remap trick that create a new sink with given name, and map it back to your original sink. See Pulse page
+
+## MPD play audio to Pulse remotely (via LAN)
+On mpd server:
+`mpd.conf` :
+```
+audio_output {
+        type    "pulse"
+        name    "kitchen"
+        sink    "kitchen"
+}
+```
+
+`.config/pulse/default.pa` : 
+```
+load-module module-null-sink sink_name=kitchen
+load-module module-rtp-send source=kitchen.monitor destination_ip=IP_REMOTE
+```
+
+On the remote pulse : 
+`.config/pulse/default.pa`
+```
+.include /etc/pulse/default.pa
+load-module module-combine-sink sink_name=both sink_properties=device.description=CombinedSink slaves=alsa_output.usb-C-Media_Electronics_Inc._USB_Audio_Device-00.analog-stereo,alsa_output.pci-0000_00_0e.0.analog-stereo
+load-module module-rtp-recv sap_address=SRC_IP sink=both
+```
