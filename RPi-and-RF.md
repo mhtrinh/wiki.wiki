@@ -64,3 +64,11 @@ rfdevice.cleanup()
 * 500 pulse length
 * 33 bit signal
 * 0 and 1 bit as protocol 1 : 0 == (1 high + 3 low)  and 1 == (3 high + 1 low)
+* When receiving: can get detected as protocol 4 with pulselength 430
+* Decimal to binary: `print("{0:034b}".format(4939414798))`
+* Binary to decimal: https://www.rapidtables.com/convert/number/binary-to-decimal.html
+## KS code
+```
+4920409578 : 01001001 010100011 101111101 11101010
+4939414798 : 01001001 100110100 101111101 00001110
+```
