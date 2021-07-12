@@ -59,6 +59,7 @@ rfdevice.cleanup()
 * See: https://github.com/sui77/rc-switch/wiki/KnowHow_LineCoding
 
 # KS door bell protocol
+* Manual: https://fccid.io/2ANPS-KSSF20R/User-Manual/User-Manual-3994199.pdf
 * Very similar to protocol 1
 * 2500 usec sync
 * 500 pulse length
