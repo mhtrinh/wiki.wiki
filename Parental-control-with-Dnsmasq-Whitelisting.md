@@ -60,5 +60,13 @@ sudo iptables -t nat -D PREROUTING -p tcp -i eth0 --dport 53 -m mac --mac-source
 
 Then setup `iptables` accordingly to map which device get what restriction by forwarding to the right instance 
 
+## Pi-hole 
+From v5.0, Pi-hole implement per-client blocking: https://docs.pi-hole.net/database/gravity/example/
+
+From what I understand: to achieve this, pi-hole use it's own modified version of `dnsmasq` called `FTLDNS` : https://docs.pi-hole.net/ftldns/dns-resolver/
+
+"Think of FTLDNS as dnsmasq with Pi-hole’s special sauce. This allows us to easily merge any upstream changes that get added, while still allowing us to continue to develop Pi-hole as we have been."
+
 ## Question comment
 By any chance, if someone end up reading this page and have question, you can raise an issue ? 
+
