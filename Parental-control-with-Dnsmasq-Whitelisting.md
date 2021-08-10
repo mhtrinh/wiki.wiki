@@ -10,7 +10,7 @@ Here we use only `dnsmasq` and `iptables` !
 * A second instance of `dnsmasq` run on a custom port, with whitelist domains.
 * `iptables` will filter request coming from specific MAC and redirect to the second instance of `dnsmasq`
 
-Turn on/off the restriction is a matter of enable/disable the `iptables` rule, which can be put in a script and `cron` or whatever scheduler that can run your script.
+Turn on/off the restriction is a matter of enable/disable the `iptables` rule, which can be put in a script. Schedule it with `cron` or whatever scheduler that can run your script.
 
 ## Restricted dnsmasq config 
 Create a dnsmasq config file `/path/restrictedDnsmasq.conf` : 
