@@ -58,7 +58,16 @@ Sink Input #40
 * Declare the bt capability with : `Class = 0x41C` in `/etc/bluetooth/main.conf`
 * First time: pair with the TV : `bluetoothctl`
 ```
-[NEW] Controller XX:XX:XX:XX:XX:XX raspberrypi [default]
+[bluetooth]# list
+Controller 00:1A:7D:DA:71:13 raspberrypi #1 [default]
+Controller 00:1A:7D:DA:71:AD raspberrypi 
+[bluetooth]# select 00:1A:7D:DA:71:AD
+[bluetooth]# list
+Controller 00:1A:7D:DA:71:13 raspberrypi #1 
+Controller 00:1A:7D:DA:71:AD raspberrypi [default]
+[bluetooth]# system-alias audioBridge
+Changing audioBridge succeeded
+[CHG] Controller 00:1A:7D:DA:71:AD Alias: audioBridge
 [bluetooth]# discoverable on
 Changing discoverable on succeeded
 [CHG] Controller XX:XX:XX:XX:XX:XX Discoverable: yes
@@ -76,6 +85,11 @@ Agent registered
 * Note: RPi onboard bt is crap ! Unusable sound. Use external one !
 
 ### Autoconnect to the TV
+* Below are just for historic reference. Use DBus (in python, use pydbus) to connect to a device. It's much more reliable than using bluetoothcl in scripting !!
+* Note: it seems that the adapter need to be discoverable in order for it to connect a device
+
+#### bluetoothcl scripting
+* This is unreliable. Probably only work with one bluetooth adapter.
 * The TV when turn on, actually wait for the connection (passive). To make the rpi establish the connection: `echo -e "connect YY:YY:YY:YY:YY:YY" | bluetoothctl 2>&1 > /dev/null`
 * Check for connection : `hcitool con | grep MAC`
    * Wait for 10s before running the check because when it try to connect, the connection will show up in `hcitool con`
@@ -105,9 +119,4 @@ ACTION=="add", SUBSYSTEM=="input", ATTR{name}=="C8:B4:22:43:DB:6A", RUN+="/bin/b
 * Try to set `flat-volumes` to `no` in `~/.config/pulse/daemon.conf` but nothing change
 * Turn out that I edit the wrong pulse conf file and by defaul mpd ulse `hardware` mixing, which take the volume from pulse, which is at 100% (see pulse volume)
 * Solved by putting `mixer_type      "software"` in the right mpd conf file
-
-
-
-
-   *
 
