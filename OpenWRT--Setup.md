@@ -33,7 +33,7 @@ This redirect DNS still have loophole:
 
 ## Issue with separate subnet
 * DLNA and Chomecast will not work out of the box. Quite painful configuration in order to make these work.
-* You cannot have different DNS server per client MAC trick. As all packet arriving on localDNS have the correct sourceIP but source MAC will be  the router MAC address !
+* You cannot have different [[DNS server per client MAC trick|Parental-control-with-Dnsmasq-Whitelisting]]. As all packet arriving on localDNS have the correct sourceIP but source MAC will be  the router MAC address !
 * Punching hole between subnet is a pain. If you allow everything in between then there is no point segregating the subnet, unless for DNS redirect. But then you have all those loophole that bypass the DNS redirection.
 
 For this reason, I give up on having a separate subnet.
