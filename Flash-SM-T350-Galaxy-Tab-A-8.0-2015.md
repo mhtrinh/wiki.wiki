@@ -73,8 +73,14 @@ From [T350XXU1BPI2_T350XAR1BPI1_XAR.zip](https://forum.xda-developers.com/t/rom-
 # Flash Magisk
 Instruction from : https://topjohnwu.github.io/Magisk/install.html
 
+I did not manage to follow the standard "Patch image" route because of Odin + crDroid ! 
+
+Tried the TWRP route :
+* Download Margisk v25.1 and rename the apk to .zip
+* Boot into TWRP and install that .zip
+* Boot normally and open Magisk : In the App section, click on Install
+
+About the Patch image route:
 * This device have ramdisk
 * No vbmeta 
-
-* Get boot.img from `crDroidAndroid-11.0-20210919-gt58wifi-v7.10.zip`
 * `fastboot` is actually download mode / odin mode (Power + Vol DOWN + Home). There is no fastboot on Samsung device
