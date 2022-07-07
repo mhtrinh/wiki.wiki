@@ -3,11 +3,21 @@ Backlight issue:
 * https://forum.xda-developers.com/t/rom-sm-t350-unofficial-crdroidandroid-10-0-v6-17-android-10-galaxy-tab-a-8-0.4158163/page-3#post-83488241
 * https://forum.xda-developers.com/t/unofficial-rom-lineageos-17-1-for-galaxy-tab-a-8-0-sm-t350.4162573/
 
+## Install Samsung driver 
+From: https://developer.samsung.com/android-usb-driver
 
 ## Install adb
 From : https://developer.android.com/studio/releases/platform-tools
 
 ## Install odin
+From: https://forum.xda-developers.com/t/patched-odin-3-13-1.3762572/
+
+Get version 3.14.2 patched
+
+## Get gapps
+From: https://opengapps.org/
+
+Get version 11 for ARM (not 64)
 
 
 ## Check if the device have BOE panel
