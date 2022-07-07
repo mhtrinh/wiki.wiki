@@ -71,3 +71,10 @@ From [T350XXU1BPI2_T350XAR1BPI1_XAR.zip](https://forum.xda-developers.com/t/rom-
 
 
 # Flash Magisk
+Instruction from : https://topjohnwu.github.io/Magisk/install.html
+
+* This device have ramdisk
+* No vbmeta 
+
+* Get boot.img from `crDroidAndroid-11.0-20210919-gt58wifi-v7.10.zip`
+* `fastboot` is actually download mode / odin mode (Power + Vol DOWN + Home). There is no fastboot on Samsung device
