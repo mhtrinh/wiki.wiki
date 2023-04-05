@@ -1,3 +1,8 @@
+# Hardware
+* `armeabi-v7a`
+* no `vbmeta` parition
+
+
 # Unlock OEM bootloader
 * Settings > About Phone > Software Information > then tap on the Build Number for seven times to enable Developer options mode.
 * Settings > Developer options 
@@ -25,6 +30,9 @@ In Odin:
 * Wipe cache
 * Install `no-verity-no-encrypt_ashyx.zip` then `SHRP_v2.3_a3y17lte.zip` : this will prevent Android from encrypting `/data` folder
 
-
+# Install Magisk (via TWRP/Sky Hawk Recovery)
+* Download latest Magisk apk from https://github.com/topjohnwu/Magisk/releases/tag/v25.2
+* Rename `.apk` to `.zip` and copy to phone
+* Boot to TWRP and "Flash" Magisk .zip file
 
 
