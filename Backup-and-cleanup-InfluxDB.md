@@ -19,7 +19,7 @@ Connected to http://localhost:8086 version 1.7.8
 InfluxDB shell version: 1.7.8
 > use home_db
 Using database home_db
-> DELETE WHERE time < '2020-01-01'
+> DELETE WHERE time < '2022-12-31 23:59:59'
 ```
 
 See: https://community.openhab.org/t/influxdb-clear-old-records/88442
