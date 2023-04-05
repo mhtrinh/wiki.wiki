@@ -6,7 +6,9 @@ Ideally do that each year ?
 
 # Backup 
 Store up to a certain date:
-``` influxd backup -portable -end 2022-12-31T23:59:59Z /storage/ext2019/backup/influxdb/influxdb-20221231```
+```
+influxd backup -portable -end 2022-12-31T23:59:59Z /storage/ext2019/backup/influxdb/influxdb-20221231
+```
 
 See: https://www.influxdata.com/blog/new-features-in-open-source-backup-and-restore/
 
