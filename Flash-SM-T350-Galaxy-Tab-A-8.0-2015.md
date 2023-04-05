@@ -18,7 +18,7 @@ From : https://developer.android.com/studio/releases/platform-tools
 ## Install odin
 From: https://forum.xda-developers.com/t/patched-odin-3-13-1.3762572/
 
-Get version 3.14.2 patched
+Get version `3.14.1_3B_PatcheB`
 
 ## Get gapps
 From: https://opengapps.org/
